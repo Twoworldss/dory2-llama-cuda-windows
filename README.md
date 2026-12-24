@@ -1,11 +1,11 @@
-# Dory2 llama.cpp CUDA для Windows
+# Dory2 llama.cpp CUDA for Windows
 
-Сборка `llama-server` с CUDA 12.8 для архитектуры sm_89 (RTX 40).
+A `llama-server` build with CUDA 12.8 for sm_89 (RTX 40).
 
-## Запуск
+## Run
 
-Поместите GGUF рядом с этим архивом и выполните:
+Place a GGUF file in this directory and run:
 
 `llama-server.exe -m model.gguf --host 127.0.0.1 --port 8080`
 
-Нужны CUDA 12 и видеокарта NVIDIA. В архиве лежат `cublas64_12.dll` и `cublasLt64_12.dll`.
+Requires NVIDIA CUDA 12 and an NVIDIA GPU. The archive includes `cublas64_12.dll` and `cublasLt64_12.dll`.
